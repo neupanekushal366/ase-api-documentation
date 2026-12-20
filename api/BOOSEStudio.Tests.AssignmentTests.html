@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AssignmentTests | Assignment Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AssignmentTests | Assignment Documentation ">
+      
+      <meta name="description" content="Tests variable assignment syntax, execution, numeric type preservation and runtime errors.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/new/feature-boose-docfx/apiSpec/new?filename=BOOSEStudio_Tests_AssignmentTests.md&amp;value=---%0Auid%3A%20BOOSEStudio.Tests.AssignmentTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Kushal Neupane - Advanced Software Engineering Portfolio">
+            Kushal Neupane - Advanced Software Engineering Portfolio
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEStudio.Tests.AssignmentTests">
+
+
+
+  <h1 id="BOOSEStudio_Tests_AssignmentTests" data-uid="BOOSEStudio.Tests.AssignmentTests" class="text-break">
+    <span dir="auto">Class AssignmentTests</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L16"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BOOSEStudio.html">BOOSEStudio</a>.<a class="xref" href="BOOSEStudio.Tests.html">Tests</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BOOSEStudio.Tests.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Tests variable assignment syntax, execution,
+numeric type preservation and runtime errors.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class AssignmentTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AssignmentTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Compile_AlreadyCompiled_ThrowsVarException_" data-uid="BOOSEStudio.Tests.AssignmentTests.Compile_AlreadyCompiled_ThrowsVarException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Compile_AlreadyCompiled_ThrowsVarException" data-uid="BOOSEStudio.Tests.AssignmentTests.Compile_AlreadyCompiled_ThrowsVarException">
+    <span dir="auto">Compile_AlreadyCompiled_ThrowsVarException()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L281"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that the assignment command
+cannot be compiled twice.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 281)]
+public void Compile_AlreadyCompiled_ThrowsVarException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_IntegerAssignment_UpdatesValue_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_IntegerAssignment_UpdatesValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_IntegerAssignment_UpdatesValue_System_String_System_Int32_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_IntegerAssignment_UpdatesValue(System.String,System.Int32)">
+    <span dir="auto">Execute_IntegerAssignment_UpdatesValue(string, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that integer assignments update
+existing variables and preserve integer values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 44)]
+[DataRow(new object?[] { &quot;radius = 100&quot;, 100 })]
+[DataRow(new object?[] { &quot;radius = radius + 10&quot;, 60 })]
+[DataRow(new object?[] { &quot;radius = radius * 2&quot;, 100 })]
+[DataRow(new object?[] { &quot;radius=75&quot;, 75 })]
+[DataRow(new object?[] { &quot;radius = -20&quot;, -20 })]
+public void Execute_IntegerAssignment_UpdatesValue(string statement, int expected)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>statement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The assignment statement to execute.</p>
+</dd>
+    <dt><code>expected</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The expected final integer value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_InvalidExpression_PreservesValue_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_InvalidExpression_PreservesValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_InvalidExpression_PreservesValue_System_String_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_InvalidExpression_PreservesValue(System.String)">
+    <span dir="auto">Execute_InvalidExpression_PreservesValue(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L215"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that failed expression evaluation
+does not overwrite the existing value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 215)]
+[DataRow(&quot;radius = 10 / 0&quot;)]
+[DataRow(&quot;radius = missing * 2&quot;)]
+public void Execute_InvalidExpression_PreservesValue(string statement)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>statement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The assignment containing an invalid calculation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_InvalidInteger_PreservesValue_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_InvalidInteger_PreservesValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_InvalidInteger_PreservesValue_System_String_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_InvalidInteger_PreservesValue(System.String)">
+    <span dir="auto">Execute_InvalidInteger_PreservesValue(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L185"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that invalid integer assignments
+do not overwrite the original value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 185)]
+[DataRow(&quot;radius = 3.14&quot;)]
+[DataRow(&quot;radius = 2147483647 + 1&quot;)]
+public void Execute_InvalidInteger_PreservesValue(string statement)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>statement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The invalid assignment statement.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_MultipleAssignments_UsesLatestValue_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_MultipleAssignments_UsesLatestValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_MultipleAssignments_UsesLatestValue" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_MultipleAssignments_UsesLatestValue">
+    <span dir="auto">Execute_MultipleAssignments_UsesLatestValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L134"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that sequential assignments use
+the most recently assigned variable value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 134)]
+public void Execute_MultipleAssignments_UsesLatestValue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_NotCompiled_ThrowsVarException_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_NotCompiled_ThrowsVarException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_NotCompiled_ThrowsVarException" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_NotCompiled_ThrowsVarException">
+    <span dir="auto">Execute_NotCompiled_ThrowsVarException()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L268"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that an assignment cannot execute
+before compilation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 268)]
+public void Execute_NotCompiled_ThrowsVarException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_OtherVariable_UsesCurrentValue_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_OtherVariable_UsesCurrentValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_OtherVariable_UsesCurrentValue" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_OtherVariable_UsesCurrentValue">
+    <span dir="auto">Execute_OtherVariable_UsesCurrentValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L106"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that assignments can use values
+from other declared variables.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 106)]
+public void Execute_OtherVariable_UsesCurrentValue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_RealAssignment_PreservesType_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_RealAssignment_PreservesType*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_RealAssignment_PreservesType" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_RealAssignment_PreservesType">
+    <span dir="auto">Execute_RealAssignment_PreservesType()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L77"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that real assignments preserve
+double-precision numeric values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 77)]
+public void Execute_RealAssignment_PreservesType()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Execute_UnknownTarget_ThrowsException_" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_UnknownTarget_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Execute_UnknownTarget_ThrowsException" data-uid="BOOSEStudio.Tests.AssignmentTests.Execute_UnknownTarget_ThrowsException">
+    <span dir="auto">Execute_UnknownTarget_ThrowsException()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L159"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that assignment to an undeclared
+variable produces a runtime exception.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 159)]
+public void Execute_UnknownTarget_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Parse_InvalidAssignment_ThrowsParserException_" data-uid="BOOSEStudio.Tests.AssignmentTests.Parse_InvalidAssignment_ThrowsParserException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Parse_InvalidAssignment_ThrowsParserException_System_String_" data-uid="BOOSEStudio.Tests.AssignmentTests.Parse_InvalidAssignment_ThrowsParserException(System.String)">
+    <span dir="auto">Parse_InvalidAssignment_ThrowsParserException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L245"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that malformed assignment syntax
+is rejected during parsing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 245)]
+[DataRow(&quot;radius =&quot;)]
+[DataRow(&quot;radius = 10 +&quot;)]
+public void Parse_InvalidAssignment_ThrowsParserException(string statement)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>statement</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The malformed assignment statement.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_AssignmentTests_Parser_QuotedEqualsSign_IsNotAssignment_" data-uid="BOOSEStudio.Tests.AssignmentTests.Parser_QuotedEqualsSign_IsNotAssignment*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_AssignmentTests_Parser_QuotedEqualsSign_IsNotAssignment" data-uid="BOOSEStudio.Tests.AssignmentTests.Parser_QuotedEqualsSign_IsNotAssignment">
+    <span dir="auto">Parser_QuotedEqualsSign_IsNotAssignment()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/AssignmentTests.cs/#L304"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that an equals sign inside quoted
+text is not interpreted as an assignment.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\AssignmentTests.cs&quot;, 304)]
+public void Parser_QuotedEqualsSign_IsNotAssignment()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

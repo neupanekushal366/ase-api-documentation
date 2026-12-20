@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class WhileTests | Assignment Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class WhileTests | Assignment Documentation ">
+      
+      <meta name="description" content="Tests While loops, nesting and execution safeguards.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/new/feature-boose-docfx/apiSpec/new?filename=BOOSEStudio_Tests_WhileTests.md&amp;value=---%0Auid%3A%20BOOSEStudio.Tests.WhileTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Kushal Neupane - Advanced Software Engineering Portfolio">
+            Kushal Neupane - Advanced Software Engineering Portfolio
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEStudio.Tests.WhileTests">
+
+
+
+  <h1 id="BOOSEStudio_Tests_WhileTests" data-uid="BOOSEStudio.Tests.WhileTests" class="text-break">
+    <span dir="auto">Class WhileTests</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L14"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BOOSEStudio.html">BOOSEStudio</a>.<a class="xref" href="BOOSEStudio.Tests.html">Tests</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BOOSEStudio.Tests.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Tests While loops, nesting and execution safeguards.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class WhileTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">WhileTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_IfInsideWhile_Succeeds_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_IfInsideWhile_Succeeds*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_IfInsideWhile_Succeeds" data-uid="BOOSEStudio.Tests.WhileTests.Execute_IfInsideWhile_Succeeds">
+    <span dir="auto">Execute_IfInsideWhile_Succeeds()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L89"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies conditional branches inside a loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 89)]
+public void Execute_IfInsideWhile_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_InfiniteLoop_ExceedsLimit_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_InfiniteLoop_ExceedsLimit*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_InfiniteLoop_ExceedsLimit" data-uid="BOOSEStudio.Tests.WhileTests.Execute_InfiniteLoop_ExceedsLimit">
+    <span dir="auto">Execute_InfiniteLoop_ExceedsLimit()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L166"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that infinite loops are terminated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 166)]
+public void Execute_InfiniteLoop_ExceedsLimit()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_NestedWhile_Succeeds_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_NestedWhile_Succeeds*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_NestedWhile_Succeeds" data-uid="BOOSEStudio.Tests.WhileTests.Execute_NestedWhile_Succeeds">
+    <span dir="auto">Execute_NestedWhile_Succeeds()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L69"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies nested While loop execution.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 69)]
+public void Execute_NestedWhile_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_ResetProgram_RepeatsLoop_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_ResetProgram_RepeatsLoop*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_ResetProgram_RepeatsLoop" data-uid="BOOSEStudio.Tests.WhileTests.Execute_ResetProgram_RepeatsLoop">
+    <span dir="auto">Execute_ResetProgram_RepeatsLoop()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L228"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that a completed loop can run again.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 228)]
+public void Execute_ResetProgram_RepeatsLoop()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_UnknownVariable_ThrowsException_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_UnknownVariable_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_UnknownVariable_ThrowsException" data-uid="BOOSEStudio.Tests.WhileTests.Execute_UnknownVariable_ThrowsException">
+    <span dir="auto">Execute_UnknownVariable_ThrowsException()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L150"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies rejection of undefined condition variables.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 150)]
+public void Execute_UnknownVariable_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_UnlinkedCommand_ThrowsException_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_UnlinkedCommand_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_UnlinkedCommand_ThrowsException_System_String_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_UnlinkedCommand_ThrowsException(System.String)">
+    <span dir="auto">Execute_UnlinkedCommand_ThrowsException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L209"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies rejection of unlinked loop commands.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 209)]
+[DataRow(&quot;while 1 = 1&quot;)]
+[DataRow(&quot;end while&quot;)]
+public void Execute_UnlinkedCommand_ThrowsException(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The individual command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_While_CountsInstructions_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_While_CountsInstructions*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_While_CountsInstructions" data-uid="BOOSEStudio.Tests.WhileTests.Execute_While_CountsInstructions">
+    <span dir="auto">Execute_While_CountsInstructions()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L187"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies actual instruction execution counting.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 187)]
+public void Execute_While_CountsInstructions()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_While_UpdatesVariable_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_While_UpdatesVariable*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_While_UpdatesVariable_System_Int32_System_String_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_While_UpdatesVariable(System.Int32,System.String)">
+    <span dir="auto">Execute_While_UpdatesVariable(int, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies normal and zero-iteration loops.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 52)]
+[DataRow(new object?[] { 0, &quot;3&quot; })]
+[DataRow(new object?[] { 3, &quot;3&quot; })]
+[DataRow(new object?[] { 5, &quot;5&quot; })]
+public void Execute_While_UpdatesVariable(int start, string expected)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>start</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The starting value.</p>
+</dd>
+    <dt><code>expected</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The expected final value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Execute_WhileInsideIf_Succeeds_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_WhileInsideIf_Succeeds*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Execute_WhileInsideIf_Succeeds_System_Int32_System_String_" data-uid="BOOSEStudio.Tests.WhileTests.Execute_WhileInsideIf_Succeeds(System.Int32,System.String)">
+    <span dir="auto">Execute_WhileInsideIf_Succeeds(int, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L110"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies loops inside conditional branches.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 110)]
+[DataRow(new object?[] { 1, &quot;3&quot; })]
+[DataRow(new object?[] { 0, &quot;0&quot; })]
+public void Execute_WhileInsideIf_Succeeds(int condition, string expected)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>condition</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The condition value.</p>
+</dd>
+    <dt><code>expected</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The expected result.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_WhileTests_Parse_InvalidBlock_ThrowsException_" data-uid="BOOSEStudio.Tests.WhileTests.Parse_InvalidBlock_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_WhileTests_Parse_InvalidBlock_ThrowsException_System_String_" data-uid="BOOSEStudio.Tests.WhileTests.Parse_InvalidBlock_ThrowsException(System.String)">
+    <span dir="auto">Parse_InvalidBlock_ThrowsException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/WhileTests.cs/#L129"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies rejection of invalid block structures.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\WhileTests.cs&quot;, 129)]
+[DataRow(&quot;end while&quot;)]
+[DataRow(&quot;while 1 = 1&quot;)]
+[DataRow(&quot;while 1 &gt;\nend while&quot;)]
+[DataRow(&quot;while 1 = 1\nend while extra&quot;)]
+[DataRow(&quot;if 1 = 1\nwhile 1 = 0\nend if\nend while&quot;)]
+[DataRow(&quot;while 1 = 0\nif 1 = 1\nend while\nend if&quot;)]
+[DataRow(&quot;while 1 = 0\nelse\nend while&quot;)]
+public void Parse_InvalidBlock_ThrowsException(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The malformed program.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
