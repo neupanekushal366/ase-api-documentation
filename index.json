@@ -622,6 +622,6 @@
   "index.html": {
     "href": "index.html",
     "title": "Advanced Software Engineering Portfolio | Assignment Documentation",
-    "summary": "Advanced Software Engineering Portfolio Welcome to my project documentation. **Student:** Kushal Neupane **Course:** MSc Information Technology ## Assignment 1 – 3D Star Chart A C# and WPF application for astronomical data visualisation and interactive 3D star exploration. ## Assignment 2 – BOOSE Studio A C# and Windows Forms programming language interpreter supporting drawing commands, variables, arrays, conditional statements, loops, methods and additional language facilities. ## API Documentation This documentation is generated using DocFX from the XML documentation comments in the application source code. Use the navigation bar to explore the documented classes, interfaces, constructors, methods and properties."
+    "summary": "Advanced Software Engineering Portfolio Student: Kushal Neupane Course: MSc Information Technology Assignment 1 – 3D Star Chart A C# and WPF application for astronomical data visualisation and interactive 3D star exploration. Assignment 2 – BOOSE Studio A C# and Windows Forms interpreter supporting drawing commands, variables, arrays, conditional statements, loops, methods and additional language facilities. API Documentation This website provides API documentation generated using DocFX from XML documentation comments in the application source code. Use the navigation bar to explore documented classes, interfaces, constructors, methods and properties."
   }
 }
