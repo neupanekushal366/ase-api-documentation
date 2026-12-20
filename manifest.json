@@ -1,0 +1,1792 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "D:/ASESecondProject",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.BOOSEarchitecture.StoredProgram.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.BOOSEarchitecture.StoredProgram.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.BOOSEarchitecture.StoredProgram",
+      "Summary": "<p sourcefile=\"api/BOOSE.BOOSEarchitecture.StoredProgram.yml\" sourcestartlinenumber=\"1\">Stores compiled BOOSE commands and manages their\nexecution, variables, methods and local scopes.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.BOOSEarchitecture.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.BOOSEarchitecture.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.BOOSEarchitecture",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Commands.Command.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Commands.Command.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Commands.Command",
+      "Summary": "<p sourcefile=\"api/BOOSE.Commands.Command.yml\" sourcestartlinenumber=\"1\">Provides the common structure for executable\nBOOSE command objects.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Commands.Evaluation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Commands.Evaluation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Commands.Evaluation",
+      "Summary": "<p sourcefile=\"api/BOOSE.Commands.Evaluation.yml\" sourcestartlinenumber=\"1\">Provides shared functionality for BOOSE variable\ndeclarations and expression-based commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Commands.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Commands.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Commands",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.BOOSEException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.BOOSEException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.BOOSEException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.BOOSEException.yml\" sourcestartlinenumber=\"1\">Represents a general exception in the BOOSE language.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.CanvasException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.CanvasException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.CanvasException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.CanvasException.yml\" sourcestartlinenumber=\"1\">Represents an exception caused by a failed\noperation on the BOOSE drawing canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.CommandException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.CommandException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.CommandException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.CommandException.yml\" sourcestartlinenumber=\"1\">Exception genereted by the StoredProgram class when a command fails. This represents a run-time error.\nAny StoredProgram class should catch such an exception and report the problem to the user.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.FactoryException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.FactoryException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.FactoryException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.FactoryException.yml\" sourcestartlinenumber=\"1\">Represents an exception generated when the command\nfactory cannot create a requested BOOSE command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.ParserException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.ParserException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.ParserException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.ParserException.yml\" sourcestartlinenumber=\"1\">Represents syntax errors encountered while\nparsing a BOOSE program.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.StoredProgramException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.StoredProgramException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.StoredProgramException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.StoredProgramException.yml\" sourcestartlinenumber=\"1\">Exception genereted by the StoredProgram class. This excption should be thrown by a StoredProgram if an operation like returning the value of a non-existant variable or attempt to call a non-existant method happens.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.VarException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.VarException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions.VarException",
+      "Summary": "<p sourcefile=\"api/BOOSE.Exceptions.VarException.yml\" sourcestartlinenumber=\"1\">Represents an exception raised when a variable\noperation or expression evaluation fails.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Exceptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Exceptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Exceptions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.ICanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.ICanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.ICanvas",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.ICanvas.yml\" sourcestartlinenumber=\"1\">Implement ICanvas for your BOOSE renderer. It has an Xpos and Ypos of the current cursor position and a pen colour.\nYour class should implement the methods below to draw on its &quot;bitmap&quot; (i.e. it may not be a bitmap, it could draw in ASCII text for example).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.ICommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.ICommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.ICommand",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.ICommand.yml\" sourcestartlinenumber=\"1\">Interface for BOOSE commands. Any Command class should implement this interface and be generated by a CommandFactory that implements the ICommandFactory interface.\nContains methods to set the Command up after its creation, manage its parameters when it is compiled and execute it when it is called.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.ICommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.ICommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.ICommandFactory",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.ICommandFactory.yml\" sourcestartlinenumber=\"1\">To add commands to BOOSE you must create a CommandFactory that uses this interface.\nYou should extend the existing BOOSE:CommandFactory (which implements this interface) and then\nimplement the MakeCommand() method. It shoudld create a new command object based on the string passed.\nAny standard BOOSE commands can then be made by calling base.MakeCommand();\nIf you do not extend the existing CommandFactory you must implement this interface and create a MakeCommand() method that creates all commands, including the standard BOOSE commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.IEvaluation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.IEvaluation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.IEvaluation",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.IEvaluation.yml\" sourcestartlinenumber=\"1\">Defines the contract for BOOSE variable declarations,\nassignments and expression evaluation commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.IParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.IParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.IParser",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.IParser.yml\" sourcestartlinenumber=\"1\">The Parser Class takes a BOOSE program as a String with each line seperated by '\\n'\nand creates command objects for each valid command and stores them in the passed in StoredProgram.\nExceptions shoulod bee generated for any syntax errors by the comand objects themselves. The parser should catch these exceptions and add them to an error list.\nWhen each valid command is generated its Compile() method is called.\nThe valid command will have its parameters processed and any variables identified.\nIt is the role of StoredProgram to run the commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.IStoredProgram.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.IStoredProgram.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces.IStoredProgram",
+      "Summary": "<p sourcefile=\"api/BOOSE.Interfaces.IStoredProgram.yml\" sourcestartlinenumber=\"1\">Runtime interface for a StoredProgram. A StoredProgram is a collection of commands that can be executed in order. It has a program counter (PC) that keeps track of the current command being executed. It also has a collection of variables that can be used in expressions. The StoredProgram can be reset, and it can be run until there are no more commands left to execute.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSE.Interfaces.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSE.Interfaces.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSE.Interfaces",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Canvas.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Canvas.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Canvas.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Canvas.AppCanvas.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE drawing canvas using a bitmap\nto render shapes, lines and text.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Canvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Canvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Canvas",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.ArrayDeclaration.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.ArrayDeclaration.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.ArrayDeclaration",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.ArrayDeclaration.yml\" sourcestartlinenumber=\"1\">Declares an integer or real BOOSE array.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.ArrayElementCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.ArrayElementCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.ArrayElementCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.ArrayElementCommand.yml\" sourcestartlinenumber=\"1\">Provides shared validation and array access\nfunctionality for Poke and Peek commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.AssertCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.AssertCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.AssertCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.AssertCommand.yml\" sourcestartlinenumber=\"1\">Validates a condition during BOOSE program execution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Assignment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Assignment.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Assignment",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Assignment.yml\" sourcestartlinenumber=\"1\">Represents a BOOSE assignment statement that\nupdates an existing numeric variable.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.BreakCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.BreakCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.BreakCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.BreakCommand.yml\" sourcestartlinenumber=\"1\">Exits the nearest enclosing BOOSE loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Call.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Call.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Call",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Call.yml\" sourcestartlinenumber=\"1\">Invokes a registered BOOSE method using\nevaluated numeric arguments.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.CaseCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.CaseCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.CaseCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.CaseCommand.yml\" sourcestartlinenumber=\"1\">Defines a numeric Case branch within a Switch block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Circle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Circle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Circle",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Circle.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE circle command, which draws\nan outlined circle at the current cursor position.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.ContinueCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.ContinueCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.ContinueCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.ContinueCommand.yml\" sourcestartlinenumber=\"1\">Skips the remaining instructions in the current\niteration of the nearest enclosing loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.DefaultCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.DefaultCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.DefaultCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.DefaultCommand.yml\" sourcestartlinenumber=\"1\">Defines a fallback branch when no Case value matches.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.DrawTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.DrawTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.DrawTo",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.DrawTo.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE drawto command, which draws\na line and updates the current cursor position.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Else.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Else.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Else",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Else.yml\" sourcestartlinenumber=\"1\">Skips remaining branches when an earlier\nconditional branch has executed.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.ElseIf.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.ElseIf.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.ElseIf",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.ElseIf.yml\" sourcestartlinenumber=\"1\">Represents an alternative conditional branch.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.EndFor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.EndFor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.EndFor",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.EndFor.yml\" sourcestartlinenumber=\"1\">Advances a For loop and repeats its body when required.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.EndIf.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.EndIf.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.EndIf",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.EndIf.yml\" sourcestartlinenumber=\"1\">Marks the end of a conditional BOOSE block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.EndMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.EndMethod.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.EndMethod",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.EndMethod.yml\" sourcestartlinenumber=\"1\">Marks the end of a BOOSE method definition.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.EndSwitchCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.EndSwitchCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.EndSwitchCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.EndSwitchCommand.yml\" sourcestartlinenumber=\"1\">Marks the end of a BOOSE Switch block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.EndWhile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.EndWhile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.EndWhile",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.EndWhile.yml\" sourcestartlinenumber=\"1\">Returns execution to the beginning of a While loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.For.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.For.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.For",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.For.yml\" sourcestartlinenumber=\"1\">Executes a counted BOOSE loop with integer bounds.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.If.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.If.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.If",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.If.yml\" sourcestartlinenumber=\"1\">Executes a conditional BOOSE instruction.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Int.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Int.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Int",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Int.yml\" sourcestartlinenumber=\"1\">Represents a BOOSE integer variable declaration\nsupporting numeric literals and expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.LoopControlCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.LoopControlCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.LoopControlCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.LoopControlCommand.yml\" sourcestartlinenumber=\"1\">Provides the common implementation for commands\nthat alter the execution of an enclosing loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Method.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Method.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Method",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Method.yml\" sourcestartlinenumber=\"1\">Represents a BOOSE method declaration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.MoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.MoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.MoveTo",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.MoveTo.yml\" sourcestartlinenumber=\"1\">Moves the current canvas position to the\nspecified X and Y coordinates.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.NumericDrawingCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.NumericDrawingCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.NumericDrawingCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.NumericDrawingCommand.yml\" sourcestartlinenumber=\"1\">Provides shared compilation and execution\nfunctionality for numeric drawing commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.NumericVariableDeclaration.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.NumericVariableDeclaration.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.NumericVariableDeclaration",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.NumericVariableDeclaration.yml\" sourcestartlinenumber=\"1\">Provides shared compilation and execution behaviour\nfor numeric variable declaration commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Peek.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Peek.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Peek",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Peek.yml\" sourcestartlinenumber=\"1\">Retrieves an array element into an existing\nnumeric BOOSE variable.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.PenColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.PenColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.PenColour",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.PenColour.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE pen colour command, which\nchanges the colour used by subsequent drawing operations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Poke.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Poke.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Poke",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Poke.yml\" sourcestartlinenumber=\"1\">Stores a numeric value in a BOOSE array element.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Real.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Real.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Real",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Real.yml\" sourcestartlinenumber=\"1\">Represents a BOOSE real variable declaration\nsupporting numeric literals and expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Rect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Rect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Rect",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Rect.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE rect command, which draws\nan outlined rectangle at the current cursor position.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.SwitchBranchCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.SwitchBranchCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.SwitchBranchCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.SwitchBranchCommand.yml\" sourcestartlinenumber=\"1\">Provides common behaviour for Case and Default branches.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.SwitchCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.SwitchCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.SwitchCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.SwitchCommand.yml\" sourcestartlinenumber=\"1\">Selects a branch according to a numeric expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.While.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.While.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.While",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.While.yml\" sourcestartlinenumber=\"1\">Repeatedly executes a block while its condition is true.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.Write.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.Write.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands.Write",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Commands.Write.yml\" sourcestartlinenumber=\"1\">Writes text, numeric values and mathematical\nexpressions onto the BOOSE drawing canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Commands.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Commands.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Commands",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Exceptions.AssertionException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Exceptions.AssertionException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Exceptions.AssertionException",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Exceptions.AssertionException.yml\" sourcestartlinenumber=\"1\">Represents a failed assertion during BOOSE\nprogram execution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Exceptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Exceptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Exceptions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Expressions.ConditionEvaluator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Expressions.ConditionEvaluator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Expressions.ConditionEvaluator",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Expressions.ConditionEvaluator.yml\" sourcestartlinenumber=\"1\">Validates and evaluates numeric BOOSE conditions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Expressions.ExpressionEvaluator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Expressions.ExpressionEvaluator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Expressions.ExpressionEvaluator",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Expressions.ExpressionEvaluator.yml\" sourcestartlinenumber=\"1\">Parses and evaluates numeric BOOSE expressions\nusing recursive descent parsing.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Expressions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Expressions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Expressions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Factories.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Factories.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Factories.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Factories.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Creates BOOSE command objects based on language\nkeywords using the Factory and Singleton patterns.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Factories.ProgramSessionFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Factories.ProgramSessionFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Factories.ProgramSessionFactory",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Factories.ProgramSessionFactory.yml\" sourcestartlinenumber=\"1\">Creates independent BOOSE execution sessions\nand initializes their required components.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Factories.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Factories.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Factories",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Form1.yml\" sourcestartlinenumber=\"1\">Represents the main user interface of BOOSE Studio.\nProvides facilities for editing, executing, opening\nand saving BOOSE programs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Interfaces.ILoopControlCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Interfaces.ILoopControlCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Interfaces.ILoopControlCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Interfaces.ILoopControlCommand.yml\" sourcestartlinenumber=\"1\">Defines a command that transfers execution\nwithin or outside an enclosing loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Interfaces.ISwitchBranch.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Interfaces.ISwitchBranch.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Interfaces.ISwitchBranch",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Interfaces.ISwitchBranch.yml\" sourcestartlinenumber=\"1\">Defines a branch belonging to a BOOSE Switch block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Interfaces.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Interfaces.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Interfaces",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Parsing.AppParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Parsing.AppParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Parsing.AppParser",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Parsing.AppParser.yml\" sourcestartlinenumber=\"1\">Parses BOOSE source code into executable commands\nand links conditionals, loops, loop controls,\nmethods and switch structures.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Parsing.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Parsing.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Parsing",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.ArrayStorage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.ArrayStorage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.ArrayStorage",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.ArrayStorage.yml\" sourcestartlinenumber=\"1\">Stores and validates integer or real array elements.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.MethodDefinition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.MethodDefinition.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.MethodDefinition",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.MethodDefinition.yml\" sourcestartlinenumber=\"1\">Represents a registered BOOSE method and its\nlocation within the compiled program.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.MethodParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.MethodParameter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.MethodParameter",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.MethodParameter.yml\" sourcestartlinenumber=\"1\">Represents a typed parameter belonging\nto a BOOSE method.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.MethodRegistry.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.MethodRegistry.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.MethodRegistry",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.MethodRegistry.yml\" sourcestartlinenumber=\"1\">Stores and retrieves BOOSE method definitions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.MethodSignature.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.MethodSignature.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.MethodSignature",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.MethodSignature.yml\" sourcestartlinenumber=\"1\">Represents the declaration of a BOOSE method,\nincluding its name, return type and parameters.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.ProgramSession.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.ProgramSession.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime.ProgramSession",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Runtime.ProgramSession.yml\" sourcestartlinenumber=\"1\">Represents an independent BOOSE execution session\ncontaining a canvas, stored program and parser.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Runtime.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Runtime.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Runtime",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.AppCanvasTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.AppCanvasTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.AppCanvasTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.AppCanvasTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for the drawing operations\nprovided by the AppCanvas class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.AppParserTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.AppParserTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.AppParserTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.AppParserTests.yml\" sourcestartlinenumber=\"1\">Contains tests for BOOSE source code parsing,\ncommand compilation and syntax error reporting.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ArrayTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ArrayTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ArrayTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ArrayTests.yml\" sourcestartlinenumber=\"1\">Tests BOOSE array declarations, storage and validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.AssertCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.AssertCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.AssertCommandTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.AssertCommandTests.yml\" sourcestartlinenumber=\"1\">Tests assertion compilation, condition evaluation\nand runtime exception handling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.AssignmentTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.AssignmentTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.AssignmentTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.AssignmentTests.yml\" sourcestartlinenumber=\"1\">Tests variable assignment syntax, execution,\nnumeric type preservation and runtime errors.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.CallTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.CallTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.CallTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.CallTests.yml\" sourcestartlinenumber=\"1\">Tests BOOSE method calls, return values\nand variable scope.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.CommandFactoryTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.CommandFactoryTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.CommandFactoryTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.CommandFactoryTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for command creation,\nfactory validation and Singleton behaviour.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ConditionEvaluatorTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ConditionEvaluatorTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ConditionEvaluatorTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ConditionEvaluatorTests.yml\" sourcestartlinenumber=\"1\">Tests comparison expressions and condition validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.DrawingCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.DrawingCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.DrawingCommandTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.DrawingCommandTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for the compilation, execution\nand validation of BOOSE drawing commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.DrawingExpressionTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.DrawingExpressionTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.DrawingExpressionTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.DrawingExpressionTests.yml\" sourcestartlinenumber=\"1\">Tests variable-based drawing parameters,\narithmetic expressions and runtime validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ElseTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ElseTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ElseTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ElseTests.yml\" sourcestartlinenumber=\"1\">Tests alternative conditional branches.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.EvaluationTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.EvaluationTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.EvaluationTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.EvaluationTests.yml\" sourcestartlinenumber=\"1\">Tests the shared declaration parsing and validation\nfunctionality of the Evaluation base class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ExpressionEvaluatorTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ExpressionEvaluatorTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ExpressionEvaluatorTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ExpressionEvaluatorTests.yml\" sourcestartlinenumber=\"1\">Tests arithmetic expression parsing, operator\nprecedence, variable lookup and error handling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ForTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ForTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ForTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ForTests.yml\" sourcestartlinenumber=\"1\">Tests counted loops, nesting and invalid loop parameters.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.IfTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.IfTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.IfTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.IfTests.yml\" sourcestartlinenumber=\"1\">Tests conditional execution and nested If blocks.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.IntTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.IntTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.IntTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.IntTests.yml\" sourcestartlinenumber=\"1\">Tests integer variable declaration, compilation,\nexecution and runtime integration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.LoopControlTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.LoopControlTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.LoopControlTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.LoopControlTests.yml\" sourcestartlinenumber=\"1\">Tests Break and Continue commands, loop destination\nlinking, nested loops and invalid command usage.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.MethodRegistryTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.MethodRegistryTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.MethodRegistryTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.MethodRegistryTests.yml\" sourcestartlinenumber=\"1\">Tests method definitions, registration,\nretrieval and program isolation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.MethodSignatureTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.MethodSignatureTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.MethodSignatureTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.MethodSignatureTests.yml\" sourcestartlinenumber=\"1\">Tests BOOSE method declarations and\nparameter validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.MethodTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.MethodTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.MethodTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.MethodTests.yml\" sourcestartlinenumber=\"1\">Tests method declarations, block matching\nand registration within BOOSE programs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.MoveToTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.MoveToTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.MoveToTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.MoveToTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for the compilation, validation\nand execution of the BOOSE MoveTo command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.PeekTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.PeekTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.PeekTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.PeekTests.yml\" sourcestartlinenumber=\"1\">Tests Peek operations, numeric conversion\nand array element retrieval.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.PokeTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.PokeTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.PokeTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.PokeTests.yml\" sourcestartlinenumber=\"1\">Tests Poke execution, numeric types and validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.ProgramSessionFactoryTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.ProgramSessionFactoryTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.ProgramSessionFactoryTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.ProgramSessionFactoryTests.yml\" sourcestartlinenumber=\"1\">Tests execution session creation, dependency injection,\nindependent program state and resource management.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.RealTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.RealTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.RealTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.RealTests.yml\" sourcestartlinenumber=\"1\">Tests real variable declarations, compilation,\nexecution and runtime integration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.StoredProgramExpressionTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.StoredProgramExpressionTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.StoredProgramExpressionTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.StoredProgramExpressionTests.yml\" sourcestartlinenumber=\"1\">Tests the integration of expression evaluation\nwith the BOOSE stored program and its interface.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.StoredProgramTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.StoredProgramTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.StoredProgramTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.StoredProgramTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for command storage and\nsequential execution within StoredProgram.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.StoredProgramVariableTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.StoredProgramVariableTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.StoredProgramVariableTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.StoredProgramVariableTests.yml\" sourcestartlinenumber=\"1\">Tests variable registration, storage and retrieval\nwithin the BOOSE stored program.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.SwitchCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.SwitchCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.SwitchCommandTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.SwitchCommandTests.yml\" sourcestartlinenumber=\"1\">Tests Switch, Case and Default commands,\nbranch selection and compound block validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.Test1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.Test1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.Test1",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.Test1.yml\" sourcestartlinenumber=\"1\">Contains tests that verify the initial configuration\nof the BOOSE Studio testing environment.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.VariableExpressionTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.VariableExpressionTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.VariableExpressionTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.VariableExpressionTests.yml\" sourcestartlinenumber=\"1\">Tests expression-based integer and real declarations\nthrough the complete BOOSE runtime.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.WhileTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.WhileTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.WhileTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.WhileTests.yml\" sourcestartlinenumber=\"1\">Tests While loops, nesting and execution safeguards.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.WriteExpressionTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.WriteExpressionTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests.WriteExpressionTests",
+      "Summary": "<p sourcefile=\"api/BOOSEStudio.Tests.WriteExpressionTests.yml\" sourcestartlinenumber=\"1\">Tests Write expressions, variable references,\nstring concatenation and error handling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.Tests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.Tests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio.Tests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEStudio.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEStudio.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEStudio",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.App.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.App.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.App",
+      "Summary": "<p sourcefile=\"api/ChartProject.App.yml\" sourcestartlinenumber=\"1\">App</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.MainWindow",
+      "Summary": "<p sourcefile=\"api/ChartProject.MainWindow.yml\" sourcestartlinenumber=\"1\">MainWindow</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.SpaceDust.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.SpaceDust.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.SpaceDust",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.Spaceship.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.Spaceship.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.Spaceship",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.Star.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.Star.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.Star",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.StarCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.StarCollection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.StarCollection",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.StarColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.StarColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.StarColour",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.StarNavigation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.StarNavigation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.StarNavigation",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.StarPosition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.StarPosition.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject.StarPosition",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ChartProject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ChartProject.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ChartProject",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

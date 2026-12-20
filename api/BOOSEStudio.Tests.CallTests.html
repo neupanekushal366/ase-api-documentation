@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class CallTests | Assignment Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CallTests | Assignment Documentation ">
+      
+      <meta name="description" content="Tests BOOSE method calls, return values and variable scope.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/new/feature-boose-docfx/apiSpec/new?filename=BOOSEStudio_Tests_CallTests.md&amp;value=---%0Auid%3A%20BOOSEStudio.Tests.CallTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Kushal Neupane - Advanced Software Engineering Portfolio">
+            Kushal Neupane - Advanced Software Engineering Portfolio
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEStudio.Tests.CallTests">
+
+
+
+  <h1 id="BOOSEStudio_Tests_CallTests" data-uid="BOOSEStudio.Tests.CallTests" class="text-break">
+    <span dir="auto">Class CallTests</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BOOSEStudio.html">BOOSEStudio</a>.<a class="xref" href="BOOSEStudio.Tests.html">Tests</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BOOSEStudio.Tests.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Tests BOOSE method calls, return values
+and variable scope.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class CallTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">CallTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_CallInsideLoop_Succeeds_" data-uid="BOOSEStudio.Tests.CallTests.Execute_CallInsideLoop_Succeeds*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_CallInsideLoop_Succeeds" data-uid="BOOSEStudio.Tests.CallTests.Execute_CallInsideLoop_Succeeds">
+    <span dir="auto">Execute_CallInsideLoop_Succeeds()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies method calls from a For loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 174)]
+public void Execute_CallInsideLoop_Succeeds()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_FailedCall_ClearsLocalScope_" data-uid="BOOSEStudio.Tests.CallTests.Execute_FailedCall_ClearsLocalScope*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_FailedCall_ClearsLocalScope" data-uid="BOOSEStudio.Tests.CallTests.Execute_FailedCall_ClearsLocalScope">
+    <span dir="auto">Execute_FailedCall_ClearsLocalScope()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L320"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies local scope cleanup after runtime errors.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 320)]
+public void Execute_FailedCall_ClearsLocalScope()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_FractionalInteger_ThrowsException_" data-uid="BOOSEStudio.Tests.CallTests.Execute_FractionalInteger_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_FractionalInteger_ThrowsException" data-uid="BOOSEStudio.Tests.CallTests.Execute_FractionalInteger_ThrowsException">
+    <span dir="auto">Execute_FractionalInteger_ThrowsException()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L277"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies integer parameter type validation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 277)]
+public void Execute_FractionalInteger_ThrowsException()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_InvalidCall_ThrowsException_" data-uid="BOOSEStudio.Tests.CallTests.Execute_InvalidCall_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_InvalidCall_ThrowsException_System_String_" data-uid="BOOSEStudio.Tests.CallTests.Execute_InvalidCall_ThrowsException(System.String)">
+    <span dir="auto">Execute_InvalidCall_ThrowsException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L228"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies rejection of invalid runtime calls.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 228)]
+[DataRow(&quot;call missing&quot;)]
+[DataRow(&quot;method int calculate int x\nend method\ncall calculate&quot;)]
+[DataRow(&quot;method int calculate int x\nend method\ncall calculate missing&quot;)]
+[DataRow(&quot;method int calculate\ncall calculate\nend method\ncall calculate&quot;)]
+[DataRow(&quot;method int first\ncall second\nend method\nmethod int second\ncall first\nend method\ncall first&quot;)]
+public void Execute_InvalidCall_ThrowsException(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The invalid program.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_LocalArray_IsScoped_" data-uid="BOOSEStudio.Tests.CallTests.Execute_LocalArray_IsScoped*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_LocalArray_IsScoped" data-uid="BOOSEStudio.Tests.CallTests.Execute_LocalArray_IsScoped">
+    <span dir="auto">Execute_LocalArray_IsScoped()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L199"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that local arrays are discarded after calls.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 199)]
+public void Execute_LocalArray_IsScoped()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_LocalScope_PreservesGlobals_" data-uid="BOOSEStudio.Tests.CallTests.Execute_LocalScope_PreservesGlobals*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_LocalScope_PreservesGlobals" data-uid="BOOSEStudio.Tests.CallTests.Execute_LocalScope_PreservesGlobals">
+    <span dir="auto">Execute_LocalScope_PreservesGlobals()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L94"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that local variables do not overwrite globals.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 94)]
+public void Execute_LocalScope_PreservesGlobals()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_Method_CanUpdateGlobal_" data-uid="BOOSEStudio.Tests.CallTests.Execute_Method_CanUpdateGlobal*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_Method_CanUpdateGlobal" data-uid="BOOSEStudio.Tests.CallTests.Execute_Method_CanUpdateGlobal">
+    <span dir="auto">Execute_Method_CanUpdateGlobal()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies access to existing global variables.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 124)]
+public void Execute_Method_CanUpdateGlobal()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_NestedCalls_ReturnCorrectly_" data-uid="BOOSEStudio.Tests.CallTests.Execute_NestedCalls_ReturnCorrectly*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_NestedCalls_ReturnCorrectly" data-uid="BOOSEStudio.Tests.CallTests.Execute_NestedCalls_ReturnCorrectly">
+    <span dir="auto">Execute_NestedCalls_ReturnCorrectly()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L147"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies nested calls to different methods.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 147)]
+public void Execute_NestedCalls_ReturnCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_RepeatedCalls_UpdatesResult_" data-uid="BOOSEStudio.Tests.CallTests.Execute_RepeatedCalls_UpdatesResult*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_RepeatedCalls_UpdatesResult" data-uid="BOOSEStudio.Tests.CallTests.Execute_RepeatedCalls_UpdatesResult">
+    <span dir="auto">Execute_RepeatedCalls_UpdatesResult()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L68"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies repeated calls and expression arguments.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 68)]
+public void Execute_RepeatedCalls_UpdatesResult()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_ResetProgram_RepeatsCall_" data-uid="BOOSEStudio.Tests.CallTests.Execute_ResetProgram_RepeatsCall*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_ResetProgram_RepeatsCall" data-uid="BOOSEStudio.Tests.CallTests.Execute_ResetProgram_RepeatsCall">
+    <span dir="auto">Execute_ResetProgram_RepeatsCall()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L296"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that method calls work after a program reset.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 296)]
+public void Execute_ResetProgram_RepeatsCall()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Execute_ValidCall_ReturnsValue_" data-uid="BOOSEStudio.Tests.CallTests.Execute_ValidCall_ReturnsValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Execute_ValidCall_ReturnsValue_System_String_System_String_System_String_" data-uid="BOOSEStudio.Tests.CallTests.Execute_ValidCall_ReturnsValue(System.String,System.String,System.String)">
+    <span dir="auto">Execute_ValidCall_ReturnsValue(string, string, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies integer, real and parameterless methods.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 37)]
+[DataRow(new object?[] { &quot;method int multiply int a, int b\nmultiply = a * b\nend method\ncall multiply 10 15&quot;, &quot;multiply&quot;, &quot;150&quot; })]
+[DataRow(new object?[] { &quot;method real scale real x\nscale = x * 1.5\nend method\ncall scale 2.5&quot;, &quot;scale&quot;, &quot;3.75&quot; })]
+[DataRow(new object?[] { &quot;method int constant\nconstant = 42\nend method\ncall constant&quot;, &quot;constant&quot;, &quot;42&quot; })]
+public void Execute_ValidCall_ReturnsValue(string source, string name, string expected)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The BOOSE program.</p>
+</dd>
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The return variable name.</p>
+</dd>
+    <dt><code>expected</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The expected result.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_CallTests_Parse_InvalidCall_ThrowsException_" data-uid="BOOSEStudio.Tests.CallTests.Parse_InvalidCall_ThrowsException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_CallTests_Parse_InvalidCall_ThrowsException_System_String_" data-uid="BOOSEStudio.Tests.CallTests.Parse_InvalidCall_ThrowsException(System.String)">
+    <span dir="auto">Parse_InvalidCall_ThrowsException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/CallTests.cs/#L259"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies rejection of malformed Call instructions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\CallTests.cs&quot;, 259)]
+[DataRow(&quot;call&quot;)]
+[DataRow(&quot;call 2bad&quot;)]
+[DataRow(&quot;call calculate 10+&quot;)]
+[DataRow(&quot;call calculate 1,2&quot;)]
+public void Parse_InvalidCall_ThrowsException(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The malformed instruction.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

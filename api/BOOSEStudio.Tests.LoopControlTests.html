@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class LoopControlTests | Assignment Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class LoopControlTests | Assignment Documentation ">
+      
+      <meta name="description" content="Tests Break and Continue commands, loop destination linking, nested loops and invalid command usage.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/new/feature-boose-docfx/apiSpec/new?filename=BOOSEStudio_Tests_LoopControlTests.md&amp;value=---%0Auid%3A%20BOOSEStudio.Tests.LoopControlTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Kushal Neupane - Advanced Software Engineering Portfolio">
+            Kushal Neupane - Advanced Software Engineering Portfolio
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEStudio.Tests.LoopControlTests">
+
+
+
+  <h1 id="BOOSEStudio_Tests_LoopControlTests" data-uid="BOOSEStudio.Tests.LoopControlTests" class="text-break">
+    <span dir="auto">Class LoopControlTests</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L14"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BOOSEStudio.html">BOOSEStudio</a>.<a class="xref" href="BOOSEStudio.Tests.html">Tests</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BOOSEStudio.Tests.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Tests Break and Continue commands, loop destination
+linking, nested loops and invalid command usage.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class LoopControlTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">LoopControlTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Break_InsideFor_ExitsLoop_" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_InsideFor_ExitsLoop*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Break_InsideFor_ExitsLoop" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_InsideFor_ExitsLoop">
+    <span dir="auto">Break_InsideFor_ExitsLoop()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L57"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Break exits a For loop early.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 57)]
+public void Break_InsideFor_ExitsLoop()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Break_InsideMethodLoop_ReturnsCorrectValue_" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_InsideMethodLoop_ReturnsCorrectValue*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Break_InsideMethodLoop_ReturnsCorrectValue" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_InsideMethodLoop_ReturnsCorrectValue">
+    <span dir="auto">Break_InsideMethodLoop_ReturnsCorrectValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L287"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Break works inside a loop declared
+within a method.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 287)]
+public void Break_InsideMethodLoop_ReturnsCorrectValue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Break_NestedLoops_ExitsInnerLoopOnly_" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_NestedLoops_ExitsInnerLoopOnly*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Break_NestedLoops_ExitsInnerLoopOnly" data-uid="BOOSEStudio.Tests.LoopControlTests.Break_NestedLoops_ExitsInnerLoopOnly">
+    <span dir="auto">Break_NestedLoops_ExitsInnerLoopOnly()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L118"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Break exits only the nearest loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 118)]
+public void Break_NestedLoops_ExitsInnerLoopOnly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Continue_DescendingFor_AdvancesCorrectly_" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_DescendingFor_AdvancesCorrectly*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Continue_DescendingFor_AdvancesCorrectly" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_DescendingFor_AdvancesCorrectly">
+    <span dir="auto">Continue_DescendingFor_AdvancesCorrectly()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L159"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies Continue with a negative For step.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 159)]
+public void Continue_DescendingFor_AdvancesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Continue_InsideFor_SkipsIteration_" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_InsideFor_SkipsIteration*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Continue_InsideFor_SkipsIteration" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_InsideFor_SkipsIteration">
+    <span dir="auto">Continue_InsideFor_SkipsIteration()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Continue skips an iteration
+while advancing the For counter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 76)]
+public void Continue_InsideFor_SkipsIteration()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_Continue_NestedLoops_SkipsInnerIteration_" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_NestedLoops_SkipsInnerIteration*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_Continue_NestedLoops_SkipsInnerIteration" data-uid="BOOSEStudio.Tests.LoopControlTests.Continue_NestedLoops_SkipsInnerIteration">
+    <span dir="auto">Continue_NestedLoops_SkipsInnerIteration()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L139"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Continue affects only the nearest
+enclosing loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 139)]
+public void Continue_NestedLoops_SkipsInnerIteration()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_InsideWhile_ExecutesCorrectly_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_InsideWhile_ExecutesCorrectly*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_InsideWhile_ExecutesCorrectly" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_InsideWhile_ExecutesCorrectly">
+    <span dir="auto">LoopControl_InsideWhile_ExecutesCorrectly()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies combined Break and Continue behaviour
+inside a While loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 95)]
+public void LoopControl_InsideWhile_ExecutesCorrectly()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_MethodWithoutLoop_ThrowsParserException_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_MethodWithoutLoop_ThrowsParserException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_MethodWithoutLoop_ThrowsParserException_System_String_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_MethodWithoutLoop_ThrowsParserException(System.String)">
+    <span dir="auto">LoopControl_MethodWithoutLoop_ThrowsParserException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L222"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that methods cannot contain loop control
+commands without an enclosing loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 222)]
+[DataRow(&quot;break&quot;)]
+[DataRow(&quot;continue&quot;)]
+public void LoopControl_MethodWithoutLoop_ThrowsParserException(string command)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>command</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The invalid command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_OutsideLoop_ThrowsParserException_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_OutsideLoop_ThrowsParserException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_OutsideLoop_ThrowsParserException_System_String_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_OutsideLoop_ThrowsParserException(System.String)">
+    <span dir="auto">LoopControl_OutsideLoop_ThrowsParserException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that loop control commands cannot
+be used outside loops.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 179)]
+[DataRow(&quot;break&quot;)]
+[DataRow(&quot;continue&quot;)]
+public void LoopControl_OutsideLoop_ThrowsParserException(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The invalid command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_SkippedLoop_DoesNotExecute_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_SkippedLoop_DoesNotExecute*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_SkippedLoop_DoesNotExecute" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_SkippedLoop_DoesNotExecute">
+    <span dir="auto">LoopControl_SkippedLoop_DoesNotExecute()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L244"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that loop control commands inside a
+skipped loop body are not executed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 244)]
+public void LoopControl_SkippedLoop_DoesNotExecute()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_UnlinkedCommand_ThrowsRuntimeException_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_UnlinkedCommand_ThrowsRuntimeException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_UnlinkedCommand_ThrowsRuntimeException_System_String_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_UnlinkedCommand_ThrowsRuntimeException(System.String)">
+    <span dir="auto">LoopControl_UnlinkedCommand_ThrowsRuntimeException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L264"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that an unlinked loop control command
+cannot execute.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 264)]
+[DataRow(&quot;break&quot;)]
+[DataRow(&quot;continue&quot;)]
+public void LoopControl_UnlinkedCommand_ThrowsRuntimeException(string command)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>command</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The standalone loop control command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BOOSEStudio_Tests_LoopControlTests_LoopControl_WithParameters_ThrowsParserException_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_WithParameters_ThrowsParserException*" data-overload></a>
+
+  <h3 id="BOOSEStudio_Tests_LoopControlTests_LoopControl_WithParameters_ThrowsParserException_System_String_" data-uid="BOOSEStudio.Tests.LoopControlTests.LoopControl_WithParameters_ThrowsParserException(System.String)">
+    <span dir="auto">LoopControl_WithParameters_ThrowsParserException(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/2026ASE/2026aseassignment-aseportfolio-neupanekushal366/blob/feature-boose-docfx/02Assignment2_BOOSE_ProgrammingLanguage/BOOSEStudio/BOOSEStudio.Tests/LoopControlTests.cs/#L201"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that Break and Continue reject parameters.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod(&quot;D:\\ASESecondProject\\02Assignment2_BOOSE_ProgrammingLanguage\\BOOSEStudio\\BOOSEStudio.Tests\\LoopControlTests.cs&quot;, 201)]
+[DataRow(&quot;break 5&quot;)]
+[DataRow(&quot;continue 5&quot;)]
+public void LoopControl_WithParameters_ThrowsParserException(string command)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>command</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The invalid loop control command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
